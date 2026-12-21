@@ -1,0 +1,13 @@
+Q3: Given an integer array, return the maximum product of any three numbers in the array?
+
+arr = [1, 10, 2, 6, 5, 3]     
+
+def max_product(arr):
+    arr1 = arr.sort()
+    n = len(arr)
+    product1 = arr[0] * arr[1] * arr[n-1]
+    product2 = arr[n-1]* arr[n-2]* arr[n-3]
+    
+    return max(product1,product2)
+print(max_product(arr))
+ 
