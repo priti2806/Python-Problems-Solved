@@ -1,0 +1,15 @@
+Q4: Given an integer array, find the sum of the largest contiguous subarray within the array. For example, given the array A = [0,-1,-5,-2,3,14] it should return 17 because of [3,14]. Note that if all the elements are negative it should return zero.
+
+A = [0, -1, -5, -2, 3, 14]
+
+def longest_sum(A):
+    current_sum =0
+    max_sum=0
+    
+    for num in A:
+        current_sum+=num
+        if current_sum < 0:
+            current_sum=0
+        max_sum = max(max_sum,current_sum)
+    return max_sum
+print(longest_sum(A))

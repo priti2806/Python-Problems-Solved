@@ -10,4 +10,3 @@ def max_product(arr):
     
     return max(product1,product2)
 print(max_product(arr))
- 
