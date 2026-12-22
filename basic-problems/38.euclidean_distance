@@ -1,0 +1,15 @@
+Q6: Compute the Euclidean Distance Between Two Series?
+
+import math
+X = [1, 2, 3]
+Y = [4, 5, 6]
+
+def euclidean_distance(X,Y):
+    
+    if len(X)!=len(Y):
+        raise ValueError("Both series must have same length")
+    total =0
+    for i in range(len(X)):
+        total+= (X[i]- Y[i])**2
+    return math.sqrt(total)
+print(euclidean_distance(X,Y)) 
