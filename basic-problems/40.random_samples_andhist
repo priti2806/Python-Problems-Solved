@@ -1,0 +1,15 @@
+Write a function to generate N samples from a normal distribution and plot them on the histogram
+
+
+import numpy as np 
+import matplotlib.pyplot as plt 
+
+
+def random_samples(N,mean=0, std=1):
+    rng = np.random.default_rng()
+    samples = rng.normal(mean, std, N)
+    plt.hist(samples,bins=30)
+    plt.show()
+    
+    return samples
+print(random_samples(1000))
