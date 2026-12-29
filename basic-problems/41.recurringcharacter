@@ -1,0 +1,17 @@
+Given a string, return the first recurring character in it, or “None” if there is no recurring character. Example: input = "pythoninterviewquestion" , output = "n"
+
+s ='pythoninterviewquestion'
+
+def recurring_char(s):
+    seen = set()
+    
+    for char in s:
+        if char in seen:
+            return char 
+        else:
+            seen.add(char)
+            
+            
+    return None 
+    
+print(recurring_char(s))
